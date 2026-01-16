@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>vairal video link</title>
+  <h1>vairal video link</h1>
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: Arial, sans-serif;
+      background: #f4f6f8;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+    }
+
+    .container {
+      background: #ffffff;
+      padding: 20px;
+      border-radius: 12px;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+      text-align: center;
+      width: 90%;
+      max-width: 400px;
+    }
+
+    .container img {
+      width: 100%;
+      max-width: 300px;
+      border-radius: 10px;
+      cursor: pointer;
+    }
+
+    .text {
+      margin-top: 15px;
+      font-size: 16px;
+      color: #333;
+    }
+
+    .countdown {
+      margin-top: 10px;
+      font-size: 14px;
+      color: #777;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    <a href="https://www.effectivegatecpm.com/mepy9zsid?key=55ea8f4c7784322a760d35324cc04a48" id="redirectLink">
+      <img src="image1.jpg" alt="Click Image">
+    </a>
+
+    <div class="text">
+ভিডিও ক্লিংক কোরেন
+    </div>
+
+    <div class="countdown">
+      <span id="seconds">3</span> 
+    </div>
+  </div>
+
+  <script>
+    let timeLeft = 3;
+    const targetUrl = "https://www.effectivegatecpm.com/mepy9zsid?key=55ea8f4c7784322a760d35324cc04a48";
+
+    const timer = setInterval(function () {
+      timeLeft--;
+      document.getElementById("seconds").innerText = timeLeft;
+
+      if (timeLeft <= 0) {
+        clearInterval(timer);
+        window.location.href = targetUrl;
+      }
+    }, 1000);
+  </script>
+
+</body>
+</html>
